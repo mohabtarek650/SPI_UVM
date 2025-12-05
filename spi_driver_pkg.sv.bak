@@ -1,0 +1,77 @@
+
+package spi_driver_pkg;
+import uvm_pkg::*;
+`include "uvm_macros.svh"
+import spi_seq_item_pkg::*;
+import spi_config_pkg::*;
+
+class spi_driver extends uvm_driver #(spi_seq_item);
+   `uvm_component_utils(spi_driver)
+
+   virtual spi_arb_if sp_vif;
+   spi_seq_item sp_stim_seq_item;
+
+   function new(string name = "spi_driver", uvm_component parent = null);
+      super.new(name, parent);
+   endfunction
+
+
+   task run_phase(uvm_phase phase);
+      super.run_phase(phase);
+
+      forever begin
+         sp_stim_seq_item = spi_seq_item::type_id::create("sp_stim_seq_item");
+         seq_item_port.get_next_item(sp_stim_seq_item);
+         
+		 
+		 
+		
+		 sp_vif.i_rstn_spi_flash = sp_stim_seq_item.i_rstn_spi_flash;   
+         sp_vif.o_spi_flash_irq = sp_stim_seq_item.o_spi_flash_irq;       
+         
+		 
+		 sp_vif.o_spi_flash_csn = sp_stim_seq_item.o_spi_flash_csn;    
+         sp_vif.o_spi_flash_so0 = sp_stim_seq_item.o_spi_flash_so0;     
+         sp_vif.o_spi_flash_so1 = sp_stim_seq_item.o_spi_flash_so1;     
+         sp_vif.o_spi_flash_so2 = sp_stim_seq_item.o_spi_flash_so2;    
+         sp_vif.o_spi_flash_so3 = sp_stim_seq_item.o_spi_flash_so3;    
+         sp_vif.o_spi_flash_si_io0_oen = sp_stim_seq_item.o_spi_flash_si_io0_oen;
+         sp_vif.o_spi_flash_si_io1_oen = sp_stim_seq_item.o_spi_flash_si_io1_oen;
+         sp_vif.o_spi_flash_si_io2_oen = sp_stim_seq_item.o_spi_flash_si_io2_oen;
+         sp_vif.o_spi_flash_si_io3_oen = sp_stim_seq_item.o_spi_flash_si_io3_oen;
+         sp_vif.i_spi_flash_si0 = sp_stim_seq_item.i_spi_flash_si0; 
+		 sp_vif.i_spi_flash_si1 = sp_stim_seq_item.i_spi_flash_si1; 
+		 sp_vif.i_spi_flash_si2 = sp_stim_seq_item.i_spi_flash_si2 ; 
+		 sp_vif.i_spi_flash_si3 = sp_stim_seq_item.i_spi_flash_si3;
+         sp_vif.spiclock = sp_stim_seq_item.spiclock;
+		  
+		  
+		  
+		 sp_vif.ahbrst = sp_stim_seq_item.ahbrst ;   
+         sp_vif.i_hready = sp_stim_seq_item.i_hready;      
+         sp_vif.i_hresp = sp_stim_seq_item.i_hresp;       
+         sp_vif.o_hwrite = sp_stim_seq_item.o_hwrite;     
+         sp_vif.o_htrans = sp_stim_seq_item.o_htrans;      
+         sp_vif.i_hrdata = sp_stim_seq_item.i_hrdata; 
+         sp_vif.o_haddr = sp_stim_seq_item.o_haddr;  
+         sp_vif.o_hwdata = sp_stim_seq_item.o_hwdata;
+		 
+		 
+		 sp_vif.i_address = sp_stim_seq_item.i_address;
+		 sp_vif.i_rd0_wr1 = sp_stim_seq_item.i_rd0_wr1;
+		  sp_vif.i_wr_data = sp_stim_seq_item.i_wr_data;
+		   sp_vif.I_valid = sp_stim_seq_item.I_valid;
+		    sp_vif.o_rd_data = sp_stim_seq_item.o_rd_data;
+			sp_vif.o_rd_valid = sp_stim_seq_item.o_rd_valid;
+			sp_vif.o_ready = sp_stim_seq_item.o_ready;
+		   @(posedge sp_vif.i_clk_spi_flash);
+          @(posedge sp_vif.ahbclk);
+		
+         seq_item_port.item_done();
+        
+         `uvm_info("Driver", sp_stim_seq_item.convert2string_stimulus(), UVM_HIGH);
+      end
+   endtask
+endclass
+endpackage
+

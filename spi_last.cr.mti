@@ -1,0 +1,235 @@
+{F:/Temp/assignments/GP SOC/spi_uvm/New folder/spi_coverage_pkg.sv} {1 {vlog -work work -vopt -sv -stats=none {F:/Temp/assignments/GP SOC/spi_uvm/New folder/spi_coverage_pkg.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package spi_coverage_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) F:/Temp/assignments/GP SOC/spi_uvm/New folder/spi_coverage_pkg.sv(3): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package spi_config_pkg
+-- Importing package spi_seq_item_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} {F:/Temp/assignments/GP SOC/spi_uvm/New folder/spi_main_sequence_pkg.sv} {1 {vlog -work work -vopt -sv -stats=none {F:/Temp/assignments/GP SOC/spi_uvm/New folder/spi_main_sequence_pkg.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package spi_main_sequence_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) F:/Temp/assignments/GP SOC/spi_uvm/New folder/spi_main_sequence_pkg.sv(4): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package spi_seq_item_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} {F:/Temp/assignments/GP SOC/spi_uvm/New folder/TOP.sv} {1 {vlog -work work -vopt -sv -stats=none {F:/Temp/assignments/GP SOC/spi_uvm/New folder/TOP.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+** Note: (vlog-2286) F:/Temp/assignments/GP SOC/spi_uvm/New folder/TOP.sv(2): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Compiling package TOP_sv_unit
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+-- Importing package spi_test_pkg
+-- Importing package spi_env_pkg
+-- Importing package spi_agent_pkg
+-- Importing package spi_driver_pkg
+-- Importing package spi_seq_item_pkg
+-- Importing package spi_config_pkg
+-- Importing package spi_monitor_pkg
+-- Importing package spi_main_sequence_pkg
+-- Importing package spi_sequencer_pkg
+-- Importing package spi_coverage_pkg
+-- Compiling module spi_top
+
+Top level modules:
+	spi_top
+
+} {} {}} {F:/Temp/assignments/GP SOC/spi_uvm/New folder/spi_seq_item_pkg.sv} {1 {vlog -work work -vopt -sv -stats=none {F:/Temp/assignments/GP SOC/spi_uvm/New folder/spi_seq_item_pkg.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package spi_seq_item_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) F:/Temp/assignments/GP SOC/spi_uvm/New folder/spi_seq_item_pkg.sv(4): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} {F:/Temp/assignments/GP SOC/spi_uvm/New folder/fifo_rd (2) (1).v} {1 {vlog -work work -vopt -stats=none {F:/Temp/assignments/GP SOC/spi_uvm/New folder/fifo_rd (2) (1).v}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling module fifo_rd
+
+Top level modules:
+	fifo_rd
+
+} {} {}} {F:/Temp/assignments/GP SOC/spi_uvm/New folder/slave.sv} {1 {vlog -work work -vopt -sv -stats=none {F:/Temp/assignments/GP SOC/spi_uvm/New folder/slave.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling module ahb_slave
+
+Top level modules:
+	ahb_slave
+
+} {} {}} {F:/Temp/assignments/GP SOC/spi_uvm/New folder/spi_agent_pkg.sv} {1 {vlog -work work -vopt -sv -stats=none {F:/Temp/assignments/GP SOC/spi_uvm/New folder/spi_agent_pkg.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package spi_agent_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) F:/Temp/assignments/GP SOC/spi_uvm/New folder/spi_agent_pkg.sv(4): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package spi_driver_pkg
+-- Importing package spi_seq_item_pkg
+-- Importing package spi_config_pkg
+-- Importing package spi_monitor_pkg
+-- Importing package spi_main_sequence_pkg
+-- Importing package spi_sequencer_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} {F:/Temp/assignments/GP SOC/spi_uvm/New folder/spi_monitor_pkg.sv} {1 {vlog -work work -vopt -sv -stats=none {F:/Temp/assignments/GP SOC/spi_uvm/New folder/spi_monitor_pkg.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package spi_monitor_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) F:/Temp/assignments/GP SOC/spi_uvm/New folder/spi_monitor_pkg.sv(5): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package spi_seq_item_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} {F:/Temp/assignments/GP SOC/spi_uvm/New folder/fifo_mem (2) (1).v} {1 {vlog -work work -vopt -stats=none {F:/Temp/assignments/GP SOC/spi_uvm/New folder/fifo_mem (2) (1).v}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling module fifo_mem
+
+Top level modules:
+	fifo_mem
+
+} {} {}} {F:/Temp/assignments/GP SOC/spi_uvm/New folder/reg_file .sv} {1 {vlog -work work -vopt -sv -stats=none {F:/Temp/assignments/GP SOC/spi_uvm/New folder/reg_file .sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling module reg_file
+
+Top level modules:
+	reg_file
+
+} {} {}} {F:/Temp/assignments/GP SOC/spi_uvm/New folder/spi_env_pkg.sv} {1 {vlog -work work -vopt -sv -stats=none {F:/Temp/assignments/GP SOC/spi_uvm/New folder/spi_env_pkg.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package spi_env_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) F:/Temp/assignments/GP SOC/spi_uvm/New folder/spi_env_pkg.sv(4): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package spi_agent_pkg
+-- Importing package spi_driver_pkg
+-- Importing package spi_seq_item_pkg
+-- Importing package spi_config_pkg
+-- Importing package spi_monitor_pkg
+-- Importing package spi_main_sequence_pkg
+-- Importing package spi_sequencer_pkg
+-- Importing package spi_coverage_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} {F:/Temp/assignments/GP SOC/spi_uvm/New folder/BIT_SYNC (2) (1).v} {1 {vlog -work work -vopt -stats=none {F:/Temp/assignments/GP SOC/spi_uvm/New folder/BIT_SYNC (2) (1).v}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling module BIT_SYNC
+
+Top level modules:
+	BIT_SYNC
+
+} {} {}} {F:/Temp/assignments/GP SOC/spi_uvm/New folder/spi_arb_if.sv} {1 {vlog -work work -vopt -sv -stats=none {F:/Temp/assignments/GP SOC/spi_uvm/New folder/spi_arb_if.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling interface spi_arb_if
+
+Top level modules:
+	--none--
+
+} {} {}} {F:/Temp/assignments/GP SOC/spi_uvm/New folder/ahbmaster.sv} {1 {vlog -work work -vopt -sv -stats=none {F:/Temp/assignments/GP SOC/spi_uvm/New folder/ahbmaster.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling module AHB_master
+
+Top level modules:
+	AHB_master
+
+} {} {}} {F:/Temp/assignments/GP SOC/spi_uvm/New folder/Top_Module.sv} {1 {vlog -work work -vopt -sv -stats=none {F:/Temp/assignments/GP SOC/spi_uvm/New folder/Top_Module.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling module Top_Module
+
+Top level modules:
+	Top_Module
+
+} {} {}} {F:/Temp/assignments/GP SOC/spi_uvm/New folder/spi_scoreboard_pkg.sv} {0 {vlog -work work -vopt -sv -stats=none {F:/Temp/assignments/GP SOC/spi_uvm/New folder/spi_scoreboard_pkg.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package spi_scoreboard_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) F:/Temp/assignments/GP SOC/spi_uvm/New folder/spi_scoreboard_pkg.sv(4): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package spi_seq_item_pkg
+-- Importing package spi_config_pkg
+** Error: ** while parsing macro expansion: 'uvm_component_utils' starting at F:/Temp/assignments/GP SOC/spi_uvm/New folder/spi_scoreboard_pkg.sv(9)
+** at F:/Temp/assignments/GP SOC/spi_uvm/New folder/spi_scoreboard_pkg.sv(9): (vlog-2730) Undefined variable: 'spi_scoreboard'.
+** Error: F:/Temp/assignments/GP SOC/spi_uvm/New folder/spi_scoreboard_pkg.sv(43): (vlog-2730) Undefined variable: 'o_rd_data_ref'.
+** Error: F:/Temp/assignments/GP SOC/spi_uvm/New folder/spi_scoreboard_pkg.sv(44): (vlog-2730) Undefined variable: 'o_rd_valid_ref'.
+** Error: F:/Temp/assignments/GP SOC/spi_uvm/New folder/spi_scoreboard_pkg.sv(45): (vlog-2730) Undefined variable: 'o_ready_ref'.
+** Error: F:/Temp/assignments/GP SOC/spi_uvm/New folder/spi_scoreboard_pkg.sv(46): (vlog-2730) Undefined variable: 'o_pwdata_ref'.
+** Error: F:/Temp/assignments/GP SOC/spi_uvm/New folder/spi_scoreboard_pkg.sv(47): (vlog-2730) Undefined variable: 'o_paddr_ref'.
+** Error: F:/Temp/assignments/GP SOC/spi_uvm/New folder/spi_scoreboard_pkg.sv(48): (vlog-2730) Undefined variable: 'o_psel_ref'.
+** Error: F:/Temp/assignments/GP SOC/spi_uvm/New folder/spi_scoreboard_pkg.sv(49): (vlog-2730) Undefined variable: 'o_pwrite_ref'.
+** Error: F:/Temp/assignments/GP SOC/spi_uvm/New folder/spi_scoreboard_pkg.sv(50): (vlog-2730) Undefined variable: 'o_penable_ref'.
+** Error: F:/Temp/assignments/GP SOC/spi_uvm/New folder/spi_scoreboard_pkg.sv(63): (vlog-2400) Identifier ('spi_apb_seq_item') found where a type or type identifier is required.
+
+} {8.0 9.0 10.0 19.0} {}} {F:/Temp/assignments/GP SOC/spi_uvm/New folder/interface_with_flash.sv} {1 {vlog -work work -vopt -sv -stats=none {F:/Temp/assignments/GP SOC/spi_uvm/New folder/interface_with_flash.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling module interface_with_flash
+
+Top level modules:
+	interface_with_flash
+
+} {} {}} {F:/Temp/assignments/GP SOC/spi_uvm/New folder/spi_config_pkg.sv} {1 {vlog -work work -vopt -sv -stats=none {F:/Temp/assignments/GP SOC/spi_uvm/New folder/spi_config_pkg.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package spi_config_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) F:/Temp/assignments/GP SOC/spi_uvm/New folder/spi_config_pkg.sv(4): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} {F:/Temp/assignments/GP SOC/spi_uvm/New folder/Async_fifo (2) (1).v} {1 {vlog -work work -vopt -stats=none {F:/Temp/assignments/GP SOC/spi_uvm/New folder/Async_fifo (2) (1).v}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling module Async_fifo
+
+Top level modules:
+	Async_fifo
+
+} {} {}} {F:/Temp/assignments/GP SOC/spi_uvm/New folder/spi_test_pkg.sv} {1 {vlog -work work -vopt -sv -stats=none {F:/Temp/assignments/GP SOC/spi_uvm/New folder/spi_test_pkg.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package spi_test_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) F:/Temp/assignments/GP SOC/spi_uvm/New folder/spi_test_pkg.sv(4): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package spi_env_pkg
+-- Importing package spi_agent_pkg
+-- Importing package spi_driver_pkg
+-- Importing package spi_seq_item_pkg
+-- Importing package spi_config_pkg
+-- Importing package spi_monitor_pkg
+-- Importing package spi_main_sequence_pkg
+-- Importing package spi_sequencer_pkg
+-- Importing package spi_coverage_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} {F:/Temp/assignments/GP SOC/spi_uvm/New folder/fifo_wr (2) (1).v} {1 {vlog -work work -vopt -stats=none {F:/Temp/assignments/GP SOC/spi_uvm/New folder/fifo_wr (2) (1).v}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling module fifo_wr
+
+Top level modules:
+	fifo_wr
+
+} {} {}} {F:/Temp/assignments/GP SOC/spi_uvm/New folder/SPI_controller1 (3) (1).sv} {2 {vlog -work work -vopt -sv -stats=none {F:/Temp/assignments/GP SOC/spi_uvm/New folder/SPI_controller1 (3) (1).sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling module SPI_FSM
+-- Compiling module RisingEdgeDetector
+** Warning: F:/Temp/assignments/GP SOC/spi_uvm/New folder/SPI_controller1 (3) (1).sv(440): (vlog-2182) 'address' might be read before written in always_comb or always @* block.
+
+Top level modules:
+	SPI_FSM
+
+} {} {}} {F:/Temp/assignments/GP SOC/spi_uvm/New folder/spi_sequencer_pkg.sv} {1 {vlog -work work -vopt -sv -stats=none {F:/Temp/assignments/GP SOC/spi_uvm/New folder/spi_sequencer_pkg.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package spi_sequencer_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) F:/Temp/assignments/GP SOC/spi_uvm/New folder/spi_sequencer_pkg.sv(4): Using implicit +incdir+C:/questasim64_2021.1/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Importing package spi_seq_item_pkg
+
+Top level modules:
+	--none--
+
+} {} {}}
